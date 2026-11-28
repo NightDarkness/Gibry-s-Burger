@@ -2,12 +2,12 @@
   "version": 1,
   "filename": "gibrys-live-latest.sqlite",
   "path": "backups/gibrys-live-latest.sqlite",
-  "dbTimestamp": "2026-11-28T09:49:15.812Z",
-  "uploadedAt": "2026-11-28T09:49:20.498Z",
+  "dbTimestamp": "2026-11-28T09:50:15.774Z",
+  "uploadedAt": "2026-11-28T09:50:21.093Z",
   "sizeBytes": 17690624,
   "ordersCount": 20,
   "menuCount": 62,
   "categoriesCount": 6,
   "notes": "Respaldo automático en vivo a GitHub",
-  "sha": "3b18aa2351bc5093878ac721c4780582cc0ce1d3"
+  "sha": "65008b50a9d9eba57bec5689e4e1f8b117594531"
 }
