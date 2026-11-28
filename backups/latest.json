@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "filename": "gibrys-2026-11-28_01-29-48-manual-13c402.sqlite",
-  "path": "backups/gibrys-2026-11-28_01-29-48-manual-13c402.sqlite",
-  "dbTimestamp": "2026-11-28T08:29:48.576Z",
-  "uploadedAt": "2026-11-28T08:29:50.030Z",
-  "sizeBytes": 221184,
-  "ordersCount": 20,
-  "menuCount": 62,
+  "filename": "gibrys-live-latest.sqlite",
+  "path": "backups/gibrys-live-latest.sqlite",
+  "dbTimestamp": "2026-11-28T09:09:19.141Z",
+  "uploadedAt": "2026-11-28T09:09:28.741Z",
+  "sizeBytes": 204800,
+  "ordersCount": 5,
+  "menuCount": 61,
   "categoriesCount": 6,
-  "notes": "Respaldo subido a repositorio GitHub",
-  "sha": "c8123d7c6d240960c30927c3406b5068a3d1bf09"
+  "notes": "Respaldo automático en vivo a GitHub",
+  "sha": "04b4f6a9e14434f7593b82b1bf2014b3fddd3ec9"
 }
